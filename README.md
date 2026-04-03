@@ -112,7 +112,7 @@ The Power BI dashboard includes:
 
 The Power BI dashboard is available in:
 /dashboards/bank_analytics_dashboard.pbix
-/dashboards/images/dashboard.png
+![Dashboard](dashboards/images/dashboard.png)
 
 ------------------------------------------------------------------------
 
